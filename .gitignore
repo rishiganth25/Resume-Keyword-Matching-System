@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env
+
+# Uploaded resumes
+uploads/*
+!uploads/.gitkeep
+
+# Operating system
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Test cache
+.pytest_cache/
+
+# Local development tools
+.agents/
+.claude/
+.qodo/
